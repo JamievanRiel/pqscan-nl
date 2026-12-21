@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-21",
+  "tranco_list_id": "LGNZ4",
+  "revision": "de02d5f2df97e86f4182ff33fcc5cef5d3eb97a8",
+  "started_at": "2026-12-21T08:22:52.453011989Z",
+  "finished_at": "2026-12-21T08:25:46.44709945Z",
+  "tranco": {
+    "total": 17211,
+    "pq_default": 12497,
+    "pq_supported": 6,
+    "classic": 3560,
+    "unreachable": 1148
+  },
+  "tranco_top_rank": 250000,
+  "tranco_top": {
+    "total": 1751,
+    "pq_default": 949,
+    "pq_supported": 1,
+    "classic": 690,
+    "unreachable": 111
+  },
+  "by_rank": [
+    {
+      "from": 1,
+      "to": 10000,
+      "total": 39,
+      "pq_default": 24,
+      "pq_supported": 0,
+      "classic": 15,
+      "unreachable": 0
+    },
+    {
+      "from": 10001,
+      "to": 50000,
+      "total": 243,
+      "pq_default": 136,
+      "pq_supported": 1,
+      "classic": 92,
+      "unreachable": 14
+    },
+    {
+      "from": 50001,
+      "to": 100000,
+      "total": 362,
+      "pq_default": 212,
+      "pq_supported": 0,
+      "classic": 130,
+      "unreachable": 20
+    },
+    {
+      "from": 100001,
+      "to": 250000,
+      "total": 1107,
+      "pq_default": 577,
+      "pq_supported": 0,
+      "classic": 453,
+      "unreachable": 77
+    },
+    {
+      "from": 250001,
+      "to": 1000000,
+      "total": 15460,
+      "pq_default": 11548,
+      "pq_supported": 5,
+      "classic": 2870,
+      "unreachable": 1037
+    }
+  ],
+  "groups": {
+    "CurveP256": 71,
+    "CurveP384": 43,
+    "X25519": 577,
+    "X25519MLKEM768": 949
+  },
+  "tls_versions": {
+    "1.2": 109,
+    "1.3": 1531
+  },
+  "sectors": {
+    "banks": {
+      "total": 27,
+      "pq_default": 23,
+      "pq_supported": 0,
+      "classic": 3,
+      "unreachable": 1
+    },
+    "government": {
+      "total": 524,
+      "pq_default": 165,
+      "pq_supported": 1,
+      "classic": 357,
+      "unreachable": 1
+    },
+    "hospitals": {
+      "total": 69,
+      "pq_default": 35,
+      "pq_supported": 0,
+      "classic": 33,
+      "unreachable": 1
+    },
+    "webshops": {
+      "total": 32,
+      "pq_default": 25,
+      "pq_supported": 0,
+      "classic": 7,
+      "unreachable": 0
+    }
+  },
+  "providers": [
+    {
+      "asn": 13335,
+      "org": "CLOUDFLARENET - Cloudflare, Inc.",
+      "total": 446,
+      "pq_default": 439,
+      "pq_supported": 0,
+      "classic": 7,
+      "unreachable": 0
+    },
+    {
+      "asn": 16509,
+      "org": "AMAZON-02 - Amazon.com, Inc.",
+      "total": 174,
+      "pq_default": 104,
+      "pq_supported": 0,
+      "classic": 70,
+      "unreachable": 0
+    },
+    {
+      "asn": 8075,
+      "org": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "total": 107,
+      "pq_default": 48,
+      "pq_supported": 0,
+      "classic": 59,
+      "unreachable": 0
+    },
+    {
+      "asn": 20940,
+      "org": "AKAMAI-ASN1 Akamai International B.V.",
+      "total": 62,
+      "pq_default": 62,
+      "pq_supported": 0,
+      "classic": 0,
+      "unreachable": 0
+    },
+    {
+      "asn": 20857,
+      "org": "TRANSIP-AS Signet B.V.",
+      "total": 57,
+      "pq_default": 4,
+      "pq_supported": 0,
+      "classic": 53,
+      "unreachable": 0
+    },
+    {
+      "asn": 396982,
+      "org": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+      "total": 45,
+      "pq_default": 39,
+      "pq_supported": 0,
+      "classic": 6,
+      "unreachable": 0
+    },
+    {
+      "asn": 24940,
+      "org": "HETZNER-AS Hetzner Online GmbH",
+      "total": 42,
+      "pq_default": 17,
+      "pq_supported": 0,
+      "classic": 25,
+      "unreachable": 0
+    },
+    {
+      "asn": 1103,
+      "org": "SURFNET-NL SURF B.V.",
+      "total": 41,
+      "pq_default": 4,
+      "pq_supported": 0,
+      "classic": 37,
+      "unreachable": 0
+    },
+    {
+      "asn": 12859,
+      "org": "NL-BIT BIT BV",
+      "total": 34,
+      "pq_default": 3,
+      "pq_supported": 0,
+      "classic": 31,
+      "unreachable": 0
+    },
+    {
+      "asn": 41887,
+      "org": "PROLOCATION Prolocation B.V.",
+      "total": 29,
+      "pq_default": 24,
+      "pq_supported": 0,
+      "classic": 5,
+      "unreachable": 0
+    },
+    {
+      "asn": 54113,
+      "org": "FASTLY - Fastly, Inc.",
+      "total": 27,
+      "pq_default": 25,
+      "pq_supported": 0,
+      "classic": 2,
+      "unreachable": 0
+    },
+    {
+      "asn": 34762,
+      "org": "COMBELL-AS Combell NV",
+      "total": 26,
+      "pq_default": 12,
+      "pq_supported": 0,
+      "classic": 14,
+      "unreachable": 0
+    },
+    {
+      "asn": 60781,
+      "org": "LEASEWEB-NL-AMS-01 LeaseWeb Netherlands B.V.",
+      "total": 26,
+      "pq_default": 4,
+      "pq_supported": 0,
+      "classic": 22,
+      "unreachable": 0
+    },
+    {
+      "asn": 20847,
+      "org": "PREVIDER-AS Previder B.V.",
+      "total": 23,
+      "pq_default": 1,
+      "pq_supported": 0,
+      "classic": 22,
+      "unreachable": 0
+    },
+    {
+      "asn": 48635,
+      "org": "CLDIN-NL Your Hosting B.V.",
+      "total": 22,
+      "pq_default": 7,
+      "pq_supported": 0,
+      "classic": 15,
+      "unreachable": 0
+    },
+    {
+      "asn": 15703,
+      "org": "TrueServer-AS TrueFullstaq B.V.",
+      "total": 21,
+      "pq_default": 0,
+      "pq_supported": 0,
+      "classic": 21,
+      "unreachable": 0
+    },
+    {
+      "asn": 16276,
+      "org": "OVH OVH SAS",
+      "total": 20,
+      "pq_default": 8,
+      "pq_supported": 0,
+      "classic": 12,
+      "unreachable": 0
+    },
+    {
+      "asn": 25182,
+      "org": "PUBLIEKE-OMROEP-AS Stichting Nederlandse Publieke Omroep",
+      "total": 16,
+      "pq_default": 0,
+      "pq_supported": 0,
+      "classic": 16,
+      "unreachable": 0
+    },
+    {
+      "asn": 31477,
+      "org": "DUOCAST-AS Duocast B.V.",
+      "total": 16,
+      "pq_default": 7,
+      "pq_supported": 0,
+      "classic": 9,
+      "unreachable": 0
+    },
+    {
+      "asn": 14061,
+      "org": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
+      "total": 13,
+      "pq_default": 4,
+      "pq_supported": 0,
+      "classic": 9,
+      "unreachable": 0
+    }
+  ],
+  "unreachable_by_error": {
+    "dns": 918,
+    "refused": 31,
+    "timeout": 170,
+    "tls": 30
+  }
+}
